@@ -15,3 +15,6 @@ __pycache__/
 # Build output
 dist/
 build/
+
+# WorkBuddy local data
+.workbuddy/
